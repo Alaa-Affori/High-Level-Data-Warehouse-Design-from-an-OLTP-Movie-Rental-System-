@@ -1,0 +1,1 @@
+SELECT * FROM sakila_dw.fact_inventory_analysis;
